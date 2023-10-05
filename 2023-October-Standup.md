@@ -5,15 +5,18 @@
 
 ## Agenda
 
-- (Gerald) Welcome / Intro
+- (Brandon) Welcome / Intro
 - Announcements
+  - (Brandon) CommunityToolkit.Maui v6.0.0 https://github.com/CommunityToolkit/Maui/releases/tag/6.0.0
   - (Brandon) CommunityToolkit.Maui.Markup v3.3.0 https://github.com/CommunityToolkit/Maui.Markup/releases/tag/3.3.0
 - CommunityToolkit.Maui
   - Proposals
-    - (None)
+    - (Brandon) [Approval Vote] Remove SkiaSharp.Views Dependency https://github.com/CommunityToolkit/Maui/issues/1424
+    - (Vlad) TabView https://github.com/CommunityToolkit/Maui/issues/121
   - PRs
-    - 
+    - (Vlad) Add Drawing Started, Cancelled and On-Drawing Command https://github.com/CommunityToolkit/Maui/pull/1440
   - Discussions
+    - (Cliff) How to Handle Discussions https://github.com/CommunityToolkit/Maui/discussions/1445
 - CommunityToolkit.Maui.Markup
   - Proposals
     - (None)
