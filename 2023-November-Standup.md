@@ -6,7 +6,7 @@
 
 - (Gerald) Welcome / Intro
 - Announcements
-  - (Victor) MICROSOFT MVP!!! 🎉
+  - (Victor) MICROSOFT MVP!!! 🎉 https://mvp.microsoft.com/en-US/MVP/profile/4358971d-5e8a-4303-afa4-b0513eff3386
   - (Brandon) Upcoming Release of CommunityToolkit.Maui v6.1.0 
     - Final release supporting .NET 7
     - Popup bug fixes, Source Generator improvements, new DrawingView features and Popup Styles
