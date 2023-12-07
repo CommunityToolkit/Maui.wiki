@@ -9,13 +9,23 @@
  
 - CommunityToolkit.Maui
   - Proposals
+    - (Shaun) Enhance PopupService to provide a set of Close methods https://github.com/CommunityToolkit/Maui/issues/1530
+    - (Brandon) Port Android MediaElement from ExoPlayer to Media3 https://github.com/CommunityToolkit/Maui/issues/1511
+    - (Brandon) Add Support for NativeAOT https://github.com/CommunityToolkit/Maui/issues/1509
   - Issues
+    - (None)
   - PRs
+    - (Shaun) Initial musings on showing popups without having to subclass Popup https://github.com/CommunityToolkit/Maui/pull/1581
   - Discussions
+    - (Cliff) Rating View plugin for MAUI https://github.com/CommunityToolkit/Maui/discussions/1495
+    - (???) Shell Routing through Attributes https://github.com/CommunityToolkit/Maui/discussions/1004
+    - (???) Add Full Screen Windows Support for MediaElement https://github.com/CommunityToolkit/Maui/discussions/929
 - CommunityToolkit.Maui.Markup
   - PRs
-    - (Brandon) https://github.com/MicrosoftDocs/CommunityToolkit/pull/351
+    - (Brandon) Add Nested (Complex) Bindings to Docs https://github.com/MicrosoftDocs/CommunityToolkit/pull/351
+  - Issues
+    - (Brandon) Typed Bindings not working as expected https://github.com/CommunityToolkit/Maui.Markup/issues/272
   - Discussions
-    - (None)
+    - (Brandon) Maui Markup way to define Styles https://github.com/CommunityToolkit/Maui.Markup/discussions/64
 - Community Q+A
   - We'll also read + answer questions in the comments during the live stream when not speaking / presenting!
