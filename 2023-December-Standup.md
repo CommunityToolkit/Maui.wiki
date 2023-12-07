@@ -6,7 +6,7 @@
 
 - (Gerald) Welcome / Intro
 - Announcements
- - (None)
+    - (None)
 - CommunityToolkit.Maui
   - Proposals
     - (Shaun) Enhance PopupService to provide a set of Close methods https://github.com/CommunityToolkit/Maui/issues/1530
