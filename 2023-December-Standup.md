@@ -16,6 +16,7 @@
     - (None)
   - PRs
     - (Shaun) Initial musings on showing popups without having to subclass Popup https://github.com/CommunityToolkit/Maui/pull/1581
+    - (Vlad) Expander in CollectionView https://github.com/CommunityToolkit/Maui/pull/1567
   - Discussions
     - (Cliff) Rating View plugin for MAUI https://github.com/CommunityToolkit/Maui/discussions/1495
     - (???) Shell Routing through Attributes https://github.com/CommunityToolkit/Maui/discussions/1004
