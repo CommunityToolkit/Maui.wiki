@@ -9,13 +9,14 @@
     - (None)
 - CommunityToolkit.Maui
   - Proposals
-    - 
+    - (Brandon) Port Android MediaPlayer to Media3: https://github.com/CommunityToolkit/Maui/issues/1511
+    - (Vlad) BadgeView https://github.com/CommunityToolkit/Maui/issues/105
   - Issues
-    - (None)
+    - (Shaun) DrawingView.GetImageStream Size has no affect: https://github.com/CommunityToolkit/Maui/issues/1397
   - PRs
-    - 
+    - (None)
   - Discussions
-    - 
+    - (None)
 - CommunityToolkit.Maui.Markup
   - PRs
     - 
