@@ -6,7 +6,7 @@
 
 - (Gerald) Welcome / Intro
 - Announcements
-    - (None)
+    - (Vlad) Statistics + Good Articles
 - CommunityToolkit.Maui
   - Proposals
     - (Brandon) Port Android MediaPlayer to Media3: https://github.com/CommunityToolkit/Maui/issues/1511
