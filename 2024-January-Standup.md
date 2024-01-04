@@ -4,7 +4,7 @@
 
 ## Agenda
 
-- (Gerald) Welcome / Intro
+- Welcome / Intro
 - Announcements
     - (Vlad) Statistics + Articles
         - https://www.linkedin.com/pulse/accessibility-birds-guy-barker-a8eee/
