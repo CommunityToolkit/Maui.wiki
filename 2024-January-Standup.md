@@ -16,7 +16,7 @@
   - PRs
     - (None)
   - Discussions
-    - (None)
+    - (Shaun) Split UseMauiCommunityToolkit https://github.com/CommunityToolkit/Maui/discussions/1631
 - CommunityToolkit.Maui.Markup
   - PRs
     - (None)
