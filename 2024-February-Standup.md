@@ -6,12 +6,18 @@
 
 - Welcome / Intro
 - Announcements
+
+- Interesting articles
+  - https://andrewlock.net/creating-a-source-generator-part-10-testing-your-incremental-generator-pipeline-outputs-are-cacheable/
+  - https://vladislavantonyuk.github.io/articles/Effortless-Android-Library-Binding
+  - https://marketplace.visualstudio.com/items?itemName=VladislavAntonyuk.launch-icon-badge-task
+    ![Launch Icon Badge](https://damienaicheh.github.io/assets/posts/2020-01-09-icons-examples.png)
     
 - CommunityToolkit.Maui
   - Proposals
     - (None)
   - Issues
-    - (None)
+    - (Vlad) Expander (https://github.com/CommunityToolkit/Maui/issues?q=is%3Aissue+sort%3Aupdated-desc+expander+is%3Aopen)
   - PRs
     - (Vlad) Windows Snackbar Rewrite https://github.com/CommunityToolkit/Maui/pull/1658
     - (Gerald) Fix usage of MediaElement in CarouselView/CollectionView https://github.com/CommunityToolkit/Maui/pull/1657
