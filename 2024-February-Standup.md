@@ -12,6 +12,7 @@
   - https://vladislavantonyuk.github.io/articles/Effortless-Android-Library-Binding
   - https://marketplace.visualstudio.com/items?itemName=VladislavAntonyuk.launch-icon-badge-task
     ![Launch Icon Badge](https://damienaicheh.github.io/assets/posts/2020-01-09-icons-examples.png)
+  - https://www.youtube.com/watch?v=M9lDKEYzwn0
     
 - CommunityToolkit.Maui
   - Proposals
