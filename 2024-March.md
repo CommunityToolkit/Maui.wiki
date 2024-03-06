@@ -1,1 +1,28 @@
-TBD
+## Monthly Standup Live Stream
+[![YouTube Link Image](https://github.com/CommunityToolkit/Maui/assets/13558917/766e5794-5544-48df-a3d4-d5a3b8357ddb)](https://www.youtube.com/watch?v=1tXid2LoMm8)
+
+
+
+## Agenda
+
+- Welcome / Intro
+- Announcements
+    
+- CommunityToolkit.Maui
+  - Proposals
+    - (None)
+  - Issues
+  - PRs
+  - Discussions
+    - (None) 
+- CommunityToolkit.Maui.Markup
+  - Proposals
+    - (None) 
+  - PRs
+    - (None)
+  - Issues
+    - (None)
+  - Discussions
+    - (None)
+- Community Q+A
+  - We'll also read + answer questions in the comments during the live stream when not speaking / presenting!
