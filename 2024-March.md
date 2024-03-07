@@ -20,7 +20,7 @@
   - Issues
     - (None)
   - PRs
-    (Brandon) FabricBot https://github.com/CommunityToolkit/Maui/pull/1675
+    - (Brandon) FabricBot https://github.com/CommunityToolkit/Maui/pull/1675
   - Discussions
     - (Vlad)  File Save Progression Report Tracking https://github.com/CommunityToolkit/Maui/discussions/1695
 - CommunityToolkit.Maui.Markup
