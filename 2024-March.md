@@ -7,7 +7,7 @@
 
 - Welcome / Intro
 - Announcements
-    - (Vlad) https://devblogs.microsoft.com/dotnet/dotnet-maui-community-toolkit-2023-highlights/
+    - (Vlad/Kym) https://devblogs.microsoft.com/dotnet/dotnet-maui-community-toolkit-2023-highlights/
     - (Vlad) https://vladislavantonyuk.github.io/articles/Testing-.NET-MAUI-Application-using-Appium-and-xUnit
     - (Vlad) https://puresourcecode.com/dotnet/maui/maui-push-notifications-using-azure-notification-hub-for-ios/
     - (Vlad) https://github.com/bijington/orbit
