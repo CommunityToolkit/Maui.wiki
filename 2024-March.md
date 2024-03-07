@@ -15,11 +15,14 @@
 
 - CommunityToolkit.Maui
   - Proposals
-    - (None)
+    - (Brandon) RatingView: https://github.com/CommunityToolkit/Maui/issues/1607
+    - (Gerald) CameraView: https://github.com/CommunityToolkit/Maui/issues/259
   - Issues
+    - (None)
   - PRs
+    (Brandon) FabricBot https://github.com/CommunityToolkit/Maui/pull/1675
   - Discussions
-    - (None) 
+    - (Unknown)  File Save Progression Report Tracking https://github.com/CommunityToolkit/Maui/discussions/1695
 - CommunityToolkit.Maui.Markup
   - Proposals
     - (None) 
