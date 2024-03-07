@@ -7,11 +7,11 @@
 
 - Welcome / Intro
 - Announcements
-    - https://devblogs.microsoft.com/dotnet/dotnet-maui-community-toolkit-2023-highlights/
-    - https://vladislavantonyuk.github.io/articles/Testing-.NET-MAUI-Application-using-Appium-and-xUnit
-    - https://puresourcecode.com/dotnet/maui/maui-push-notifications-using-azure-notification-hub-for-ios/
-    - https://github.com/bijington/orbit
-    - https://www.youtube.com/watch?v=JOJRzVqTmBY
+    - (Vlad) https://devblogs.microsoft.com/dotnet/dotnet-maui-community-toolkit-2023-highlights/
+    - (Vlad) https://vladislavantonyuk.github.io/articles/Testing-.NET-MAUI-Application-using-Appium-and-xUnit
+    - (Vlad) https://puresourcecode.com/dotnet/maui/maui-push-notifications-using-azure-notification-hub-for-ios/
+    - (Vlad) https://github.com/bijington/orbit
+    - (Vlad) https://www.youtube.com/watch?v=JOJRzVqTmBY
 
 - CommunityToolkit.Maui
   - Proposals
