@@ -7,7 +7,7 @@
 
 - Welcome / Intro
 - Announcements
-    - (All) New Release: v8.0.0
+    - (All) CommunityToolkit.Maui v8.0.0: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.0
 
 - CommunityToolkit.Maui
   - Proposals
