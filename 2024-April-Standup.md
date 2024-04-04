@@ -7,6 +7,7 @@
 
 - Welcome / Intro
 - Announcements
+    - (Brandon) .NET MAUI: https://dometrain.com/bundle/from-zero-to-hero-dotnet-maui/
     - (All) CommunityToolkit.Maui v8.0.0: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.0
     - (All) CommunityToolkit.Maui v8.0.1: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.1
 
