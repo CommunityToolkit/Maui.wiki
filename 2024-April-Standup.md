@@ -8,6 +8,7 @@
 - Welcome / Intro
 - Announcements
     - (Brandon) .NET MAUI From Zero to Hero: https://dometrain.com/bundle/from-zero-to-hero-dotnet-maui/
+    - (Vlad) Choose the right framework for your next application: https://vladislavantonyuk.github.io/articles/Choose-the-right-framework-for-your-next-application
     - (All) CommunityToolkit.Maui v8.0.0: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.0
     - (All) CommunityToolkit.Maui v8.0.1: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.1
 
