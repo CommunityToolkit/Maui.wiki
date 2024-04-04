@@ -16,6 +16,7 @@
   - Proposals
   - Issues
     - (Vlad) Toast.Show crashing on iOS Release builds  https://github.com/CommunityToolkit/Maui/issues/1752
+    - (Tanya) If the AvatarView has an Image assigned to it, there is no way of it showing the text as a fallback. https://github.com/CommunityToolkit/Maui/issues/1732
   - PRs
     - Fix Snackbar on Toast for iOS Release Builds: https://github.com/CommunityToolkit/Maui/pull/1767
   - Discussions
