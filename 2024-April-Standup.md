@@ -8,12 +8,17 @@
 - Welcome / Intro
 - Announcements
     - (All) CommunityToolkit.Maui v8.0.0: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.0
+    - (All) CommunityToolkit.Maui v8.0.1: https://github.com/CommunityToolkit/Maui/releases/tag/8.0.1
 
 - CommunityToolkit.Maui
   - Proposals
   - Issues
+    - (Vlad) Toast.Show crashing on iOS Release builds  https://github.com/CommunityToolkit/Maui/issues/1752
   - PRs
+    - Fix Snackbar on Toast for iOS Release Builds: https://github.com/CommunityToolkit/Maui/pull/1767
   - Discussions
+    - (Brandon) Store the Window Size + Position on Windows: https://github.com/CommunityToolkit/Maui/discussions/1777
+    - (Vlad) MAUI Staggered CollectionView  https://github.com/CommunityToolkit/Maui/discussions/1764
 - CommunityToolkit.Maui.Markup
   - Proposals
     - (None) 
