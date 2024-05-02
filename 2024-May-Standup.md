@@ -6,11 +6,19 @@
 
 - Welcome / Intro
 - Announcements
+  - Upcoming Releases
+    - CommunityToolkit.Maui v9.0.0
+    - CommunityToolkit.Maui.Maps v2.0.2
+    - CommunityToolkit.Maui.MediaElement v3.1.1
 - CommunityToolkit.Maui
   - Proposals
   - Issues
+    - (Brandon) Extreme CPU usage by Ant-Blazor Select-Component https://github.com/CommunityToolkit/Maui/issues/1837
+    - (Brandon) MediaElement stops after running in background after few minutes on Android https://github.com/CommunityToolkit/Maui/issues/1362
   - PRs
+    - (Gerald) CameraView https://github.com/CommunityToolkit/Maui/pull/1758
   - Discussions
+    - (Brandon / Shaun) Maui packages not in sync with the latest stable visual studio release  https://github.com/CommunityToolkit/Maui/discussions/1850
 - CommunityToolkit.Maui.Markup
   - Proposals
     - (None) 
