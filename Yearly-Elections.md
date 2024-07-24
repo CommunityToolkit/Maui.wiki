@@ -43,4 +43,5 @@ We ask the community to avoid abusing the voting system by creating new GitHub a
 ## Election Results
 
 You can find the results of each year's elections here:
+- [2024 Core Maintainer Elections](https://github.com/CommunityToolkit/Maui/discussions/2011)
 - [2023 Core Maintainer Elections](https://github.com/CommunityToolkit/Maui/discussions/1282)
