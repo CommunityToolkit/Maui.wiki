@@ -10,7 +10,7 @@
   - Core Maintainer Election Results: https://github.com/CommunityToolkit/Maui/discussions/2011
   - Upcoming Releases
     - CommunityToolkit.Maui v9.0.3
-    - CommunityToolkit.Maui.Markup v4.0.1
+    - CommunityToolkit.Maui.Markup v4.1.0
     - CommunityToolkit.Maui.MediaElement v4.0.2
     - CommunityToolkit.Maui.Camera v1.0.4
     - CommunityToolkit.Maui.Maps v1.0.4
