@@ -19,6 +19,7 @@
     - (Gerald) Cannot capture image with CameraView using just MVVM  https://github.com/CommunityToolkit/Maui/issues/1993
   - PRs
     - (James) Update MediaElement to use Media3: https://github.com/CommunityToolkit/Maui/pull/2076
+    - (Brandon) Add AOT Compatibility https://github.com/CommunityToolkit/Maui/pull/1820
   - Discussions
     - (Cliff) Barcode scanning: https://github.com/CommunityToolkit/Maui/discussions/1687
     - (Cliff) MathExpressionConverter boolean support: https://github.com/CommunityToolkit/Maui/discussions/2084
