@@ -32,7 +32,7 @@
   - Proposals
     - (None) 
   - PRs
-    - (Brandon) Add Style<T> Constructor Overload https://github.com/CommunityToolkit/Maui.Markup/pull/289
+    - (None) 
   - Issues
     - (None)
   - Discussions
