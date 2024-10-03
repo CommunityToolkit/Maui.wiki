@@ -12,7 +12,7 @@
     - CommunityToolkit.Maui.Camera v1.0.5
   - Upcoming Releases
     - CommunityToolkit.Maui.Markup v4.2.0
-    - CommunityToolkit.Maui.MediaElement v4.1.2 (requires hottfix: https://github.com/CommunityToolkit/Maui/pull/2245)
+    - CommunityToolkit.Maui.MediaElement v4.1.2 (requires hot fix: https://github.com/CommunityToolkit/Maui/pull/2245)
 - CommunityToolkit.Maui
   - Proposals
     - (James) Add support for local files and package resources to MediaElement https://github.com/CommunityToolkit/Maui/issues/2151
