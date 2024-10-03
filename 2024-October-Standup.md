@@ -19,9 +19,9 @@
   - Issues
     - (Vlad) SpeechToText on iOS 17 cuts off or fails to recognize many words https://github.com/CommunityToolkit/Maui/issues/1966
   - PRs
-    - (Vlad) Use GitHub Actions https://github.com/CommunityToolkit/Maui/pull/2091
-    - (Brandon) Ensure TouchBehavior.LongPressCompleted event fires when LongPressCommand is null https://github.com/CommunityToolkit/Maui/pull/2239
     - (Vlad) Offline Speech Recognition https://github.com/CommunityToolkit/Maui/pull/2242
+    - (Brandon) Ensure TouchBehavior.LongPressCompleted event fires when LongPressCommand is null https://github.com/CommunityToolkit/Maui/pull/2239
+    - (Vlad) Use GitHub Actions https://github.com/CommunityToolkit/Maui/pull/2091
     - (James) Update MediaElement to Media3 https://github.com/CommunityToolkit/Maui/pull/2076
     - (James) Add subtitle support https://github.com/CommunityToolkit/Maui/pull/1918
   - Discussions
