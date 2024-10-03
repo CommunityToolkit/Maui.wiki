@@ -19,7 +19,6 @@
   - Issues
     - (Vlad) SpeechToText on iOS 17 cuts off or fails to recognize many words https://github.com/CommunityToolkit/Maui/issues/1966
   - PRs
-    - (Shaun) Use Specific iOS + MacCatalayst TFM https://github.com/CommunityToolkit/Maui/pull/2243
     - (Vlad) Use GitHub Actions https://github.com/CommunityToolkit/Maui/pull/2091
     - (Brandon) Ensure TouchBehavior.LongPressCompleted event fires when LongPressCommand is null https://github.com/CommunityToolkit/Maui/pull/2239
     - (Vlad) Offline Speech Recognition https://github.com/CommunityToolkit/Maui/pull/2242
@@ -28,6 +27,7 @@
   - Discussions
     - (James) Update MediaElement Transport Controls for Windows https://github.com/CommunityToolkit/Maui/discussions/2236
     - (James) Enable/Disable MediaElement foreground service https://github.com/CommunityToolkit/Maui/discussions/2225
+    - (Shaun) Use Specific iOS + MacCatalayst TFM https://github.com/CommunityToolkit/Maui/pull/2243
 
 - CommunityToolkit.Maui.Markup
   - Proposals
