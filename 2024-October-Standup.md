@@ -15,10 +15,19 @@
     - CommunityToolkit.Maui.MediaElement v4.1.2
 - CommunityToolkit.Maui
   - Proposals
-    - (None)
+    - (James) Add support for local files and package resources to MediaElement https://github.com/CommunityToolkit/Maui/issues/2151
   - Issues
+    - (Vlad) SpeechToText on iOS 17 cuts off or fails to recognize many words https://github.com/CommunityToolkit/Maui/issues/1966
   - PRs
+    - (Shaun) Use Specific iOS + MacCatalayst TFM https://github.com/CommunityToolkit/Maui/pull/2243
+    - (Vlad) Use GitHub Actions https://github.com/CommunityToolkit/Maui/pull/2091
+    - (Brandon) Ensure TouchBehavior.LongPressCompleted event fires when LongPressCommand is null https://github.com/CommunityToolkit/Maui/pull/2239
+    - (Vlad) Offline Speech Recognition https://github.com/CommunityToolkit/Maui/pull/2242
+    - (James) Update MediaElement to Media3 https://github.com/CommunityToolkit/Maui/pull/2076
+    - (James) Add subtitle support https://github.com/CommunityToolkit/Maui/pull/1918
   - Discussions
+    - (James) Update MediaElement Transport Controls for Windows https://github.com/CommunityToolkit/Maui/discussions/2236
+    - (James) Enable/Disable MediaElement foreground service https://github.com/CommunityToolkit/Maui/discussions/2225
 
 - CommunityToolkit.Maui.Markup
   - Proposals
