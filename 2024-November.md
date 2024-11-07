@@ -1,6 +1,6 @@
 ## Monthly Standup Live Stream
 
-[![Monthly Standup Icon](https://github.com/user-attachments/assets/fba3ac00-b3d2-470c-b3e8-fd45d50fbe28)](https://www.youtube.com/watch?v=BWhCa9H15qA)
+[![Monthly Standup Icon](https://github.com/user-attachments/assets/f2dd30d2-1688-445d-9841-2dbbe39f016b)](https://www.youtube.com/watch?v=CxyYBO9dcLE)
 
 ## Agenda
 
