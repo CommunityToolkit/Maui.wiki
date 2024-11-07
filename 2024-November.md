@@ -9,6 +9,7 @@
   - Upcoming .NET 8 Releases
     - CommunityToolkit.Maui v9.1.1
     - CommunityToolkit.Maui.MediaElement v4.1.3
+    - CommunityToolkit.Maui.Maps v2.0.4
   - Upcoming .NET 9 Releases
     - CommunityToolkit.Maui v10.0.0
     - CommunityToolkit.Maui.Markup v5.0.0
