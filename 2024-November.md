@@ -26,6 +26,8 @@
     - (Vlad) Use GitHub Actions https://github.com/CommunityToolkit/Maui/pull/2091
     - (James) Subtitle Support for MediaElement https://github.com/CommunityToolkit/Maui/pull/1918
   - Discussions
+    - (James) MediaElement Transport Controls for Windows https://github.com/CommunityToolkit/Maui/discussions/2236
+    - (James) MediaElement enable / disable MediaElement foreground service https://github.com/CommunityToolkit/Maui/discussions/2225
 
 - CommunityToolkit.Maui.Markup
   - Proposals
