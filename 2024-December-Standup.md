@@ -9,7 +9,8 @@
 - Announcements
   - Recent .NET 9 Releases
     - CommunityToolkit.Maui.Markup v5.1.0
-  - Upcoming .NET 9 Releases
+  - .NET 9 Progress Report (Blockers): https://github.com/CommunityToolkit/Maui/pull/2215
+  - (Still) Upcoming .NET 9 Releases
     - CommunityToolkit.Maui v10.0.0
     - CommunityToolkit.Maui.MediaElement v5.0.0
     - CommunityToolkit.Maui.Maps v3.0.0
@@ -17,13 +18,16 @@
 - CommunityToolkit.Maui
   - Proposals
   - Issues
-    - (None)
+    - (James) MediaElement Notification Prompt Overrides and Alters Push Notification Settings on Android  https://github.com/CommunityToolkit/Maui/issues/2364
   - PRs
+    - (James) Update MediaElement Transport Controls for Windows https://github.com/CommunityToolkit/Maui/pull/2329
+    - (James) Update Media Element to use Media3  https://github.com/CommunityToolkit/Maui/pull/2076
+    - (James) 
   - Discussions
 
 - CommunityToolkit.Maui.Markup
   - Proposals
-    - (None) 
+    - (Brandon) Automated Setter method for Two-Way Binding and Default BindableProperties https://github.com/CommunityToolkit/Maui.Markup/issues/345
   - PRs
     - (Brandon) Update to .NET 9 https://github.com/CommunityToolkit/Maui.Markup/pull/324
   - Issues
