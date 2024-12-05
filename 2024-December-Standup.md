@@ -19,6 +19,7 @@
   - Proposals
   - Issues
     - (James) MediaElement Notification Prompt Overrides and Alters Push Notification Settings on Android  https://github.com/CommunityToolkit/Maui/issues/2364
+    - (Vlad) Popup 2.0 (https://redth.codes/popups-with-net-maui-no-plugin-nuget-needed)
   - PRs
     - (James) Update MediaElement Transport Controls for Windows https://github.com/CommunityToolkit/Maui/pull/2329
     - (James) Update Media Element to use Media3  https://github.com/CommunityToolkit/Maui/pull/2076
