@@ -15,6 +15,7 @@
     - CommunityToolkit.Maui.MediaElement v5.0.0
     - CommunityToolkit.Maui.Maps v3.0.0
     - CommunityToolkit.Maui.Camera v2.0.0
+  - Locker - Lock stale issues and PRs (https://github.com/CommunityToolkit/Maui/actions/workflows/locker.yml)
 - CommunityToolkit.Maui
   - Proposals
   - Issues
