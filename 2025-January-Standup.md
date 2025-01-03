@@ -9,7 +9,7 @@
   - Proposals
     - TBD
   - Issues
-    - (Shaun) DrawingView.GetImageStream Size has no affect: https://github.com/CommunityToolkit/Maui/issues/1397
+    - TBD
   - PRs
     - TBD
   - Discussions
