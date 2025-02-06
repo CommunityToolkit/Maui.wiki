@@ -8,14 +8,17 @@
 - Welcome / Intro
 - Announcements
   - Upcoming Releases
-    - CommunityToolkit.Maui v10.0.1
-    - CommunityToolkit.Maui.Camera v2.0.1
-    - CommunityToolkit.Maui.Maps v3.0.1
-  - Locker - Lock stale issues and PRs (https://github.com/CommunityToolkit/Maui/actions/workflows/locker.yml)
+    - CommunityToolkit.Maui v10.1.0
+    - CommunityToolkit.Maui.Camera v2.0.2
+    - CommunityToolkit.Maui.MediaElement v3.0.2
 - CommunityToolkit.Maui
   - Proposals
+    - (None)
   - Issues
+    - (Vlad) [OfflineSpeechToText Failure: LanguageNotSupported](https://github.com/CommunityToolkit/Maui/issues/2463)
+    - (Vald) [Map doesn't re-render If there is no internet](https://github.com/CommunityToolkit/Maui/issues/2440)
   - PRs
+    - (Vlad) Popup V2](https://github.com/CommunityToolkit/Maui/pull/1581)
   - Discussions
     - (None)
 
