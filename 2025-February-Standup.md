@@ -19,7 +19,7 @@
     - (Vlad) [Map doesn't re-render If there is no internet](https://github.com/CommunityToolkit/Maui/issues/2440)
   - PRs
     - (Vlad) [xUnit V3](https://github.com/CommunityToolkit/Maui/pull/2486)
-    - (Vlad) [Expander fixes](https://github.com/CommunityToolkit/Maui/pull/2456)
+    - (Vlad) [Expander fixes](https://github.com/CommunityToolkit/Maui/pull/1567)
     - (Vlad) [Popup V2](https://github.com/CommunityToolkit/Maui/pull/1581)
   - Discussions
     - (None)
