@@ -8,7 +8,7 @@
 - Welcome / Intro
 - Announcements
   - Upcoming Releases
-    - CommunityToolkit.Maui v10.1.0
+    - CommunityToolkit.Maui v11.1.0
     - CommunityToolkit.Maui.Camera v2.0.2
     - CommunityToolkit.Maui.MediaElement v3.0.2
 - CommunityToolkit.Maui
