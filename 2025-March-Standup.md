@@ -24,6 +24,7 @@
   - Proposals
     - (None)
   - Issues
+    - (Brandon) CameraView on Windows crashes app when the camera is in use https://github.com/CommunityToolkit/Maui/issues/2520
     - (Vlad) Map doesn't re-render If there is no internet  https://github.com/CommunityToolkit/Maui/issues/2440
     - (Vlad) OfflineSpeechToText Failure: LanguageNotSupported https://github.com/CommunityToolkit/Maui/issues/2463
   - PRs
