@@ -9,10 +9,11 @@
 - Announcements
   - Upcoming Releases
     - CommunityToolkit.Maui v11.2.0
-      - RatingView
+      - RatingView https://github.com/CommunityToolkit/Maui/pull/2191
       - Requires .NET 9.0.200
       - Updates dependency to Microsoft.Maui.Controls v9.0.40
     - CommunityToolkit.Maui.Camera v2.0.3
+      - [Android] Sync ImageCapture Use Case w/ Display Rotation https://github.com/CommunityToolkit/Maui/pull/2523
       - Requires .NET 9.0.200
       - Updates dependency to Microsoft.Maui.Controls v9.0.40
       - Removes AndroidX Dependencies
