@@ -7,6 +7,7 @@
 
 - Welcome / Intro
 - Announcements
+  - Follow up on Minimum Supported Versions: https://github.com/MicrosoftDocs/CommunityToolkit/pull/524
   - Upcoming Releases
     - CommunityToolkit.Maui v11.2.0
       - RatingView https://github.com/CommunityToolkit/Maui/pull/2191
