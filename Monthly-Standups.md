@@ -7,6 +7,7 @@ Subscribe to the [.NET Foundation YouTube Channel](https://www.youtube.com/c/NET
 ### 2025
 * [2025 January](https://github.com/CommunityToolkit/Maui/wiki/2025-January-Standup)
 * [2025 February](https://github.com/CommunityToolkit/Maui/wiki/2025-February-Standup)
+* [2025 March](https://github.com/CommunityToolkit/Maui/wiki/2025-March-Standup)
 
 ### 2024
 
