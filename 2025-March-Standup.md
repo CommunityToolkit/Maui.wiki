@@ -7,19 +7,30 @@
 
 - Welcome / Intro
 - Announcements
-  - Releases
-    - CommunityToolkit.Maui v11.1.0
-    - CommunityToolkit.Maui.Camera v2.0.2
-    - CommunityToolkit.Maui.MediaElement v3.0.2
+  - Upcoming Releases
+    - CommunityToolkit.Maui v11.2.0
+      - RatingView
+      - Requires .NET 9.0.200
+      - Updates dependency to Microsoft.Maui.Controls v9.0.40
+    - CommunityToolkit.Maui.Camera v2.0.3
+      - Requires .NET 9.0.200
+      - Updates dependency to Microsoft.Maui.Controls v9.0.40
+      - Removes AndroidX Dependencies
+    - CommunityToolkit.Maui.MediaElement v3.0.3
+      - Updates dependency to Microsoft.Maui.Controls v9.0.40
+      - Removes AndroidX Dependencies
 - CommunityToolkit.Maui
   - Proposals
     - (None)
   - Issues
-    - 
+    - (Vlad) Map doesn't re-render If there is no internet  https://github.com/CommunityToolkit/Maui/issues/2440
+    - (Vlad) OfflineSpeechToText Failure: LanguageNotSupported https://github.com/CommunityToolkit/Maui/issues/2463
   - PRs
-    - 
+    - (Brandon / Vlad / Shaun) Popup V2 https://github.com/CommunityToolkit/Maui/pull/1581
+    - (Vlad) Map doesn't re-render If there is no internet https://github.com/CommunityToolkit/Maui/pull/2512
+    - (Vlad) SpeechRecognition Fixes https://github.com/CommunityToolkit/Maui/pull/2562
   - Discussions
-    - (None)
+    - (James) Enable/Disable MediaElement foreground service https://github.com/CommunityToolkit/Maui/discussions/2225
 
 - CommunityToolkit.Maui.Markup
   - Proposals
