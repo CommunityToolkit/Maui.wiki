@@ -15,6 +15,7 @@
     - (Vlad) [Proposal] Speech to Text support audio/media file (https://github.com/CommunityToolkit/Maui/issues/2589)
   - PRs
     - (Vlad) Return support Android 33 offline speech recognition (https://github.com/CommunityToolkit/Maui/pull/2578)
+    - (Gerald/Brandon) Pin WindowsSdkPackageVersion https://github.com/CommunityToolkit/Maui/pull/2613
   - Discussions
     - (None)
 
