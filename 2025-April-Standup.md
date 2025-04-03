@@ -17,7 +17,7 @@
     - (Vlad) Return support Android 33 offline speech recognition (https://github.com/CommunityToolkit/Maui/pull/2578)
     - (Gerald/Brandon) Pin WindowsSdkPackageVersion https://github.com/CommunityToolkit/Maui/pull/2613
   - Discussions
-    - (James) Device specific testing for Media Element and testing non Shell Navigation (https://github.com/CommunityToolkit/Maui/discussions/2615)
+    - (James) Device specific testing for Media Element and testing non Shell Navigation (https://github.com/CommunityToolkit/Maui/discussions/2615 (https://github.com/CommunityToolkit/Maui/pull/1444)
 
 - CommunityToolkit.Maui.Markup
   - Proposals
