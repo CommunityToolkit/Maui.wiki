@@ -16,11 +16,13 @@
   - PRs
     - (Vlad) Return support Android 33 offline speech recognition (https://github.com/CommunityToolkit/Maui/pull/2578)
   - Discussions
+    - (None)
 
 - CommunityToolkit.Maui.Markup
   - Proposals
+    - (None)
   - PRs
-    - 
+    - (None)
   - Issues
     - (None)
   - Discussions
