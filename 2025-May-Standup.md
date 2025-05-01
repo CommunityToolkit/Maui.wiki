@@ -13,7 +13,8 @@
   - Proposals
     - (None)
   - Discussions
-    - (None)
+    - James - Full Screen Events:  https://github.com/CommunityToolkit/Maui/pull/2041
+    - James - Subtitle Support: https://github.com/CommunityToolkit/Maui/pull/1918
 
 - CommunityToolkit.Maui.Markup
   - Proposals
