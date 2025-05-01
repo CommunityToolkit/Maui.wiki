@@ -12,6 +12,10 @@
 - CommunityToolkit.Maui
   - Proposals
     - (None)
+  - Issues
+    - Gerald - Remove InternalsVisibleTo for Toolkit https://github.com/dotnet/maui/pull/28994
+  - PRs 
+    - Brandon - Popup v2: https://github.com/CommunityToolkit/Maui/pull/1581
   - Discussions
     - James - Full Screen Events:  https://github.com/CommunityToolkit/Maui/pull/2041
     - James - Subtitle Support: https://github.com/CommunityToolkit/Maui/pull/1918
