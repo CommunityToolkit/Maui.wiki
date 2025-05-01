@@ -8,12 +8,12 @@
 - Welcome / Intro
 - Announcements
   - Releases
-    - 
+    - (None)
 - CommunityToolkit.Maui
   - Proposals
-    - (Brandon) [Proposal] Expander animation (https://github.com/CommunityToolkit/Maui/issues/2521)
+    - (None)
   - Discussions
-    - (James) Device specific testing for Media Element and testing non Shell Navigation (https://github.com/CommunityToolkit/Maui/discussions/2615 (https://github.com/CommunityToolkit/Maui/pull/1444)
+    - (None)
 
 - CommunityToolkit.Maui.Markup
   - Proposals
