@@ -69,7 +69,7 @@ This can now be controller by the [`PopupOptions`](#popupoptions) class.
 
 ## PopupOptions
 
-When displaying a popup through the `IPopupService` developers can now pass in options that customize the behavior and appearance of the displayed popup.
+When displaying a popup through the `IPopupService`, `Page`, `Shell` or `INavigation`, developers can now pass in options that customize the behavior and appearance of the displayed popup.
 
 ### `CanBeDismissedByTappingOutsideOfPopup`
 
@@ -148,16 +148,5 @@ public class MyViewModel : INotifyPropertyChanged
 }
 ```
 
-Migration Guide
+## IPopupService.Show methods
 
-Popup XAML/CS
-
-Remove CanBeDismissedByTappingOutsideOfPopup and pass parameter using PopupOptions
-Color is replaced with Background Color
-Size is replaced with WidthRequest and HeightRequest
-You can now use any View as Popup Content without inheriting it from Popup. But if you need to return a result from the popup, you have to inherit from Popup.
-
-Popup Service
-
-All popup configurations can be configured using PopupOptions and passed as a parameter
-You need to pass INavigation to make sure the popup is displayed on the correct window.
