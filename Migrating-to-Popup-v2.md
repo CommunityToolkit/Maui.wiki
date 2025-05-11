@@ -69,6 +69,8 @@ This can now be controller by the [`PopupOptions`](#popupoptions) class.
 
 ## PopupOptions
 
+When displaying a popup through the `IPopupService` developers can now pass in options that customize the behavior and appearance of the displayed popup.
+
 ### `CanBeDismissedByTappingOutsideOfPopup`
 
 ### `PageOverlayColor`
@@ -81,7 +83,70 @@ This can now be controller by the [`PopupOptions`](#popupoptions) class.
 
 ## Passing data to a popup has changed
 
-A new approach to passing data.
+The original way of passing data through the `onPresenting` parameter when calling `IPopupService.Show` no longer exists. This has now been replaced by using the `IQueryAttributable` interface that integrates with .NET MAUI Shell. You can use it just like you do with .NET MAUI Shell to [Process navigation data using a single method](dotnet/maui/fundamentals/shell/navigation?view=net-maui-9.0#process-navigation-data-using-a-single-method). This change was made in order to provide a unified and therefore consistent way of passing navigation data around a .NET MAUI application.
+
+Original way:
+
+```csharp
+public class NamePopupViewModel : ObservableObject
+{
+    [ObservableProperty]
+    string name = "";
+}
+
+public class MyViewModel : INotifyPropertyChanged
+{
+    private readonly IPopupService popupService;
+
+    public MyViewModel(IPopupService popupService)
+    {
+        this.popupService = popupService;
+    }
+
+    public void DisplayPopup()
+    {
+        this.popupService.ShowPopup<NamePopupViewModel>(onPresenting: viewModel => viewModel.Name = "Shaun");
+    }
+}
+```
+
+New way:
+
+```csharp
+public class NamePopupViewModel : ObservableObject, IQueryAttributable
+{
+    [ObservableProperty]
+    string name = "";
+
+    public void ApplyQueryAttributes(IDictionary<string, object> query)
+    {
+        Name = query["Name"] as string;
+    }
+}
+
+public class MyViewModel : INotifyPropertyChanged
+{
+    private readonly IPopupService popupService;
+
+    public MyViewModel(IPopupService popupService)
+    {
+        this.popupService = popupService;
+    }
+
+    public async Task DisplayPopup()
+    {
+        var queryAttributes = new Dictionary<string, object>
+        {
+            ["Name"] = "Shaun"
+        };
+
+        await this.popupService.ShowPopupAsync<NamePopupViewModel>(
+            Shell.Current,
+            options: null,
+            queryAttributes);
+    }
+}
+```
 
 Migration Guide
 
