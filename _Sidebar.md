@@ -6,6 +6,7 @@
 ## Usage
 * [[Getting Started]] 🙌
 * [[Preview-Packages]] 🌙
+* [[Migrating to Popup v2]]
 
 ## Contribution
 * [[Submitting a New Feature]] 📫
