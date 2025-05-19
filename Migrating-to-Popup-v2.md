@@ -28,7 +28,7 @@ Now that popups can be displayed multiple times we have provided support for reg
 
 ### Removed the need to subclass Popup
 
-You can now use any `View` as the popup content without inheriting from `Popup`. The only caveat to this rule is - if you need to return a result from the popup, you have to inherit from `Popup`.
+You can now use any `View` as the popup content without needing to inherit from `Popup`. The only caveat to this rule is - if you need to return a result from the popup, you have to inherit from `Popup`.
 
 ### Replaced properties
 
@@ -76,6 +76,8 @@ This can now be controller by the [`PopupOptions`](#popupoptions) class.
 ### PopupOptions
 
 When displaying a popup through the `IPopupService`, `Page`, `Shell` or `INavigation`, developers can now pass in options that customize the behavior and appearance of the displayed popup.
+
+**Note that each of the following properties are `BindableProperty` definitions meaning you can change them dynamically and control the visuals of the Popup from bindings.**
 
 #### `CanBeDismissedByTappingOutsideOfPopup`
 
