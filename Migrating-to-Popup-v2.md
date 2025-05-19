@@ -97,7 +97,7 @@ Original way:
 public class NamePopupViewModel : ObservableObject
 {
     [ObservableProperty]
-    string name = "";
+    public partial string Name { get; set; } = "";
 }
 
 public class MyViewModel : INotifyPropertyChanged
@@ -122,7 +122,7 @@ New way:
 public class NamePopupViewModel : ObservableObject, IQueryAttributable
 {
     [ObservableProperty]
-    string name = "";
+    public partial string Name { get; set; } = "";
 
     public void ApplyQueryAttributes(IDictionary<string, object> query)
     {
