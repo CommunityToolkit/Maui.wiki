@@ -6,6 +6,8 @@
 ## Usage
 * [[Getting Started]] 🙌
 * [[Preview-Packages]] 🌙
+
+## Migration Guides
 * [[Migrating to Popup v2]]
 
 ## Contribution
