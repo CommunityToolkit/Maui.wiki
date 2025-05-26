@@ -158,7 +158,7 @@ public class MyViewModel : INotifyPropertyChanged
 
 ### IPopupService methods
 
-All methods on `IPopupService` now require a developer to pass in the `Shell` or `INavigation` implementation in order to determine which window the popup will be displayed on.
+All methods (`Show` and `Close`) on `IPopupService` now require a developer to pass in the `Shell` or `INavigation` implementation in order to determine which window the popup will be displayed on.
 
 #### Using `INavigation`
 
