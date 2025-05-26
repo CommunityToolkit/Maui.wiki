@@ -156,5 +156,28 @@ public class MyViewModel : INotifyPropertyChanged
 }
 ```
 
-### IPopupService.Show methods
+### IPopupService methods
 
+All methods on `IPopupService` now require a developer to pass in the `Shell` or `INavigation` implementation in order to determine which window the popup will be displayed on.
+
+#### Using `INavigation`
+
+You can pass in the `Shell.Current` property in order to provide the current instance. The following example assumes the earlier example of `SimplePopup` exists within the codebase and uses the `Navigation` property that exists on the base class of `Page` provided by .NET MAUI.
+
+```csharp
+public class MyPage : ContentPage
+{
+    public async Task DisplayPopup()
+    {
+        await popupService.ShowPopupAsync<SimplePopup>(Navigation);
+    }
+}
+```
+
+#### Using `Shell`
+
+You can pass in the `Shell.Current` property in order to provide the current instance. The following example assumes the earlier example of `SimplePopup` exists within the codebase.
+
+```csharp
+await popupService.ShowPopupAsync<SimplePopup>(Shell.Current);
+```
