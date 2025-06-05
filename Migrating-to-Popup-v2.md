@@ -4,7 +4,7 @@ This comes with a number of breaking changes but we promise that you are going t
 
 ## Why did we break things?
 
-We did try hard to make a seamless migration path however this was just not feasible. We experienced an overwhelming number of issues in the original popup implementation and made the hard decision to drop and replace it with something we believe will be much more stable. The sheer fact that the [Pull Request](https://github.com/CommunityToolkit/Maui/pull/1581) introducing popup v2 closed 31 issues just goes to show the impact!
+We did try hard to make a seamless migration path however this was just not feasible. We experienced an overwhelming number of issues in the original popup implementation and made the hard decision to drop and replace it with something we believe will be much more stable. The sheer fact that the [Pull Request](https://github.com/CommunityToolkit/Maui/pull/1581) introducing popup v2 closed 33 issues just goes to show the impact!
 
 The original implementation made use of platform specific implementations to show the popup (e.g. `UIPopoverPresentationController` on iOS and macOS) while this worked well at the general presentation of a view it lead to many issues within our codebase aimed at dealing with layouts and sizing of the content - this is something that MAUI already does for us.
 
@@ -67,7 +67,7 @@ This can now be controller by the [`PopupOptions`](#popupoptions) class.
 
 ### Improved styling out of the box
 
-`Popup`s now have their content wrapped inside a `Border` control making it easy to style without having to increase the complexity of your popup view.
+`Popup`s now have their content wrapped inside a `Border` control making it easy to style without having to increase the complexity of your popup view. If you want to disable this default Border rendering then read on into `PopupOptions`.
 
 This can now be controller by the [`PopupOptions`](#popupoptions) class.
 
@@ -79,13 +79,113 @@ When displaying a popup through the `IPopupService`, `Page`, `Shell` or `INaviga
 
 #### `CanBeDismissedByTappingOutsideOfPopup`
 
+`PopupOptions` provides the `CanBeDismissedByTappingOutsideOfPopup` property which can control the whether the user can tap or click outside of the Popup bounds to dismiss the currently displayed Popup. This is `true` by default. The following example shows how to prevent a user from being able to dismiss the Popup.
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    CanBeDismissedByTappingOutsideOfPopup = false
+});
+```
+
+> [!NOTE]
+> It is possible to cache `PopupOptions` to reuse on future navigation actions or with other popups that share the same configuration, that would prevent unnecessary allocations.
+
 #### `PageOverlayColor`
+
+`PopupOptions` provides the `PageOverlayColor` property which can control the `Color` that overlays the current page. The following example shows how to set the `PageOverlayColor` to orange.
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    PageOverlayColor = Colors.Orange
+});
+```
+![popup-page-overlay-opaque](https://github.com/user-attachments/assets/a83a855c-a5ae-4a30-88f3-9c9cb05dda02 "Popup rendering with an opaque orange background")
+
+The above `Popup` renders with an opaque background, to control the opacity modify the alpha property of a `Color`. The following example shows how to
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    PageOverlayColor = Colors.Orange.WithAlpha(0.5f)
+});
+```
+
+![popup-page-overlay-translucent](https://github.com/user-attachments/assets/92a25cd5-2f11-4ed5-8aec-d8a24a4ee631 "Popup rendering with a translucent orange background")
+
 
 #### `OnTappingOutsideOfPopup`
 
+This property is a new introduction and allows developers to receive a callback when, as the name suggests, the popup is closed by tapping outside.
+
 #### `Shape`
 
+`PopupOptions` provides the `Shape` property which can control the appearance of the border around the content displayed in the `Popup`. The following example shows how to set the border to be a rounded rectangle with a corner radius of 4 and a stroke of blue.
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    Shape = new RoundRectangle
+    {
+        CornerRadius = new CornerRadius(4),
+        Stroke = Colors.Blue,
+        StrokeThickness = 4
+    }
+});
+```
+
+![popup-blue-border](https://github.com/user-attachments/assets/e5cb6821-79a8-4560-bce0-ff37c82b6975 "Popup rendering with a blue border")
+
+
+For more details on how to customize the `Shape` property see [.NET MAUI Shapes](/dotnet/maui/user-interface/controls/shapes/).
+
+##### Disable the Popup Border
+
+In order to disable the border on a Popup, simply set the `Shape` property to `null`. The following example shows how to achieve this
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    Shape = null
+});
+```
+
+![popup-no-border](https://github.com/user-attachments/assets/aaef7eba-82f4-4296-99bf-c1c0f4dd4c96 "Popup rendering with no border")
+
 #### `Shadow`
+
+`PopupOptions` provides the `Shadow` property which can control the shadow which is applied to the `Popup`. The following example shows how to set the shadow to be green with an opacity of 80%.
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    Shadow = new Shadow
+    {
+        Brush = Brush.Green,
+        Opacity = 0.8f
+    }
+});
+```
+
+![popup-green-shadow](https://github.com/user-attachments/assets/6893f80a-1432-4859-8acb-06199427a65d "Popup rendering with a green shadow at 80% transparency")
+
+
+For more details on how to customize the `Shadow` property see [.NET MAUI Shadow](/dotnet/maui/user-interface/shadow).
+
+##### Disable the Popup Shadow
+
+In order to disable the border on a Popup, simply set the `Shape` property to `null`. The following example shows how to achieve this
+
+```csharp
+await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
+{
+    Shadow = null
+});
+```
+
+![popup-no-shadow](https://github.com/user-attachments/assets/e8ad6547-f5f4-4a2d-8f2c-2454277fdcce "Popup rendering with no shadow")
+
 
 ### Passing data to a popup has changed
 
@@ -126,7 +226,7 @@ public class NamePopupViewModel : ObservableObject, IQueryAttributable
 
     public void ApplyQueryAttributes(IDictionary<string, object> query)
     {
-        Name = query["Name"] as string;
+        Name = query[nameof(NamePopupViewModel.Name)] as string;
     }
 }
 
@@ -143,7 +243,7 @@ public class MyViewModel : INotifyPropertyChanged
     {
         var queryAttributes = new Dictionary<string, object>
         {
-            ["Name"] = "Shaun"
+            [nameof(NamePopupViewModel.Name)] = "Shaun"
         };
 
         await this.popupService.ShowPopupAsync<NamePopupViewModel>(
@@ -179,3 +279,7 @@ You can pass in the `Shell.Current` property in order to provide the current ins
 ```csharp
 await popupService.ShowPopupAsync<SimplePopup>(Shell.Current);
 ```
+
+## Finishing up
+
+We hope that you enjoy the new functionality!
