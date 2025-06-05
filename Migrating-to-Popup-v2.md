@@ -101,7 +101,8 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
     PageOverlayColor = Colors.Orange
 });
 ```
-![popup-page-overlay-opaque](https://github.com/user-attachments/assets/a83a855c-a5ae-4a30-88f3-9c9cb05dda02 "Popup rendering with an opaque orange background")
+
+<img src="https://github.com/user-attachments/assets/a83a855c-a5ae-4a30-88f3-9c9cb05dda02" width=30% height=30%>
 
 The above `Popup` renders with an opaque background, to control the opacity modify the alpha property of a `Color`. The following example shows how to
 
@@ -112,8 +113,7 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
 });
 ```
 
-![popup-page-overlay-translucent](https://github.com/user-attachments/assets/92a25cd5-2f11-4ed5-8aec-d8a24a4ee631 "Popup rendering with a translucent orange background")
-
+<img src="https://github.com/user-attachments/assets/92a25cd5-2f11-4ed5-8aec-d8a24a4ee631" width=30% height=30%>
 
 #### `OnTappingOutsideOfPopup`
 
@@ -135,8 +135,7 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
 });
 ```
 
-![popup-blue-border](https://github.com/user-attachments/assets/e5cb6821-79a8-4560-bce0-ff37c82b6975 "Popup rendering with a blue border")
-
+<img src="https://github.com/user-attachments/assets/e5cb6821-79a8-4560-bce0-ff37c82b6975" width=30% height=30%>
 
 For more details on how to customize the `Shape` property see [.NET MAUI Shapes](/dotnet/maui/user-interface/controls/shapes/).
 
@@ -151,7 +150,7 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
 });
 ```
 
-![popup-no-border](https://github.com/user-attachments/assets/aaef7eba-82f4-4296-99bf-c1c0f4dd4c96 "Popup rendering with no border")
+<img src="https://github.com/user-attachments/assets/aaef7eba-82f4-4296-99bf-c1c0f4dd4c96" width=30% height=30%>
 
 #### `Shadow`
 
@@ -168,8 +167,7 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
 });
 ```
 
-![popup-green-shadow](https://github.com/user-attachments/assets/6893f80a-1432-4859-8acb-06199427a65d "Popup rendering with a green shadow at 80% transparency")
-
+<img src="https://github.com/user-attachments/assets/6893f80a-1432-4859-8acb-06199427a65d" width=30% height=30%>
 
 For more details on how to customize the `Shadow` property see [.NET MAUI Shadow](/dotnet/maui/user-interface/shadow).
 
@@ -184,8 +182,7 @@ await this.ShowPopupAsync(new SimplePopup(), new PopupOptions
 });
 ```
 
-![popup-no-shadow](https://github.com/user-attachments/assets/e8ad6547-f5f4-4a2d-8f2c-2454277fdcce "Popup rendering with no shadow")
-
+<img src="https://github.com/user-attachments/assets/e8ad6547-f5f4-4a2d-8f2c-2454277fdcce" width=30% height=30%>
 
 ### Passing data to a popup has changed
 
