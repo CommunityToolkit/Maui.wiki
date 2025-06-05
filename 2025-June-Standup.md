@@ -16,7 +16,8 @@
   - PRs 
     - Shaun - Popup v2: https://github.com/CommunityToolkit/Maui/pull/1581
   - Discussions
-    - TBD
+    - James - Add support to make AndroidForegroundService optional to MediaElement: https://github.com/CommunityToolkit/Maui/pull/2658
+    - James - Full screen events: https://github.com/CommunityToolkit/Maui/pull/2041
 
 - CommunityToolkit.Maui.Markup
   - Proposals
