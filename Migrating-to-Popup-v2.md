@@ -4,11 +4,9 @@ This comes with a number of breaking changes but we promise that you are going t
 
 ## Why did we break things?
 
-We did try hard to make a seamless migration path however this was just not feasible. We experienced an overwhelming number of issues in the original popup implementation and made the hard decision to drop and replace it with something we believe will be much more stable.
+We did try hard to make a seamless migration path however this was just not feasible. We experienced an overwhelming number of issues in the original popup implementation and made the hard decision to drop and replace it with something we believe will be much more stable. The sheer fact that the Pull Request introducing popup v2 closed 31 issues just goes to show the impact!
 
 The original implementation made use of platform specific implementations to show the popup (e.g. `UIPopoverPresentationController` on iOS and macOS) while this worked well at the general presentation of a view it lead to many issues within our codebase aimed at dealing with layouts and sizing of the content - this is something that MAUI already does for us.
-
-The sheer fact that the Pull Request introducing popup v2 closed 31 issues just goes to show the impact!
 
 ## Migrating from v1 to v2
 
