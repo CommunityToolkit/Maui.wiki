@@ -18,6 +18,8 @@
   - Discussions
     - James - Add support to make AndroidForegroundService optional to MediaElement: https://github.com/CommunityToolkit/Maui/pull/2658
     - James - Full screen events: https://github.com/CommunityToolkit/Maui/pull/2041
+    - Shaun - More Custom Layouts: https://github.com/CommunityToolkit/Maui/discussions/2679
+    - Shaun - [BindableProperty] source generators to support partial properties: https://github.com/CommunityToolkit/Maui/discussions/2687
 
 - CommunityToolkit.Maui.Markup
   - Proposals
