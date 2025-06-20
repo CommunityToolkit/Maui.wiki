@@ -8,41 +8,23 @@ As we prepare for an official release, we may release 'official' preview package
 
 To access these previews, you can simply ensure you have the [Include prerelease](https://docs.microsoft.com/nuget/create-packages/prerelease-packages#installing-and-updating-pre-release-packages) checkbox checked in Visual Studio. This will search and display any preview packages in the version dropdown for CommunityToolkit.Maui [[NuGet Packages]]. We typically use the suffix `-preview` for any of these releases.
 
-# Azure Feeds
+# Pull Requests 🚧
 
-We have a number of public NuGet feeds hosted from our Azure DevOps pipeline. These are not found by default when searching the main NuGet server from within Visual Studio. You must add alternate [Package sources](https://docs.microsoft.com/nuget/consume-packages/install-use-packages-visual-studio#package-sources) within the Visual Studio settings or if sharing within a team/project setup [packageSources](https://docs.microsoft.com/nuget/reference/nuget-config-file#packagesources) within a `nuget.config` file.
+To find the package for the latest successful build of a PR you are interested in you can perform the following steps:
 
-## Latest 🌙
+1. Navigate to the Pull Request that you want to download the build for
+2. Select the `Checks` tab
+3. Expand the `Build` section on the left hand side
+4. Click on `Build Library (windows-latest)`
 
-Feed URL: `https://pkgs.dev.azure.com/dotnet/CommunityToolkit/_packaging/CommunityToolkit-MainLatest/nuget/v3/index.json`
+<img width="1502" alt="Screenshot 2025-06-20 at 21 54 05" src="https://github.com/user-attachments/assets/e20e18f7-e2e3-4918-8df4-24556bb4eb37" />
 
-The Latest feed is updated whenever a change is merged to the main branch. It contains the latest changes to the next versions of the Community Toolkit. It is a great feed to help test the latest set of features which have gone through the development process and are pending release. (_Note: It is possible new features can still be changed or removed before a release._)
+5. Scroll down to and expand `Publish Packages`
+6. Click on the `Artefact download URL`
 
-By the way: you can not only find the .NET MAUI Community Toolkit here but also others!
+<img width="1482" alt="Screenshot 2025-06-20 at 21 54 54" src="https://github.com/user-attachments/assets/968cdd67-ccdb-456e-9972-792fab24ad93" />
 
-## Pull Requests 🚧
-
-Feed URL: `https://pkgs.dev.azure.com/dotnet/CommunityToolkit/_packaging/CommunityToolkit-PullRequests/nuget/v3/index.json`
-
-🚨 The Pull Request feed is automatically built from PRs that are submitted. They may contain untested features, unreviewed fixes, and code which has not been validated. It is important to understand these risks before pulling a package from the feed.
-
-That said, the Pull Request feed is a great feed to help other developers test and review their features before they are added to the Toolkit, or if you just need the fix from the PR before it's released by the team.
-
-To find the package for the latest successful build of a PR you are interested in, at the bottom of the PR listing there will be a Checks block.
-
-![Checks Block](images/Checks-Block.png)
-
-Expanding this by clicking the `Show all checks` on the right side will show you all the completed check that were made using the code from this PR.  You can then select the 'Details' link to be taken to the Azure Pipeline where the PR was built and tested.
-
-![Expanded PR Checks with Build Number](images/Preview-Packages-PR-Checks.png)
-
-Click the link in Release -> Artifacts
-
-![Link to Release Artifacts](images/ReleaseArtifacts.png)
-
-![Click the link to the Published Files](images/PublishedFiles.png)
-
-![Download Artifacts](images/DownloadArtifacts.png)
+7. Accept and download the file
 
 To install the package first you have to unzip into a known location and then you can use the 'Package Manager Console' command:
 
