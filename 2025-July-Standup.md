@@ -10,14 +10,16 @@
     - (None)
 - CommunityToolkit.Maui
   - Proposals
-    - (None)
+    - Vlad - [Camera recording](https://github.com/CommunityToolkit/Maui/issues/2706)
   - Issues
-    - Gerald - Remove InternalsVisibleTo for Toolkit https://github.com/dotnet/maui/pull/28994
+    - Brandon - [[BUG] Popup v2 - TabbedPage navigation bar disappear when showing a Popup](https://github.com/CommunityToolkit/Maui/issues/2708)
   - PRs 
-    - Shaun - Popup v2: https://github.com/CommunityToolkit/Maui/pull/1581
+    - Shaun - [Make it possible to pass parameters over to INavigation based popups](https://github.com/CommunityToolkit/Maui/pull/2740)
+    - James - [Add support to make AndroidForegroundService optional to MediaElement](https://github.com/CommunityToolkit/Maui/pull/2658)
+    - James - [Full screen events](https://github.com/CommunityToolkit/Maui/pull/2041)
+    - Vlad - [Publish main to github nuget](https://github.com/CommunityToolkit/Maui/pull/2760)
+    - Shaun - [Provide an extension method to detect if popup was previous page](https://github.com/CommunityToolkit/Maui/pull/2767)
   - Discussions
-    - James - Add support to make AndroidForegroundService optional to MediaElement: https://github.com/CommunityToolkit/Maui/pull/2658
-    - James - Full screen events: https://github.com/CommunityToolkit/Maui/pull/2041
     - Shaun - More Custom Layouts: https://github.com/CommunityToolkit/Maui/discussions/2679
     - Shaun - [BindableProperty] source generators to support partial properties: https://github.com/CommunityToolkit/Maui/discussions/2687
 
