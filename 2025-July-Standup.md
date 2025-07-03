@@ -1,13 +1,15 @@
 ## Monthly Live Stream
 
-[![Monthly Standup Icon](https://github.com/user-attachments/assets/8ef04dce-3318-4b40-b38a-26734a06e48e)](https://www.youtube.com/watch?v=A-SKVW1Y-nc)
+[![Monthly Standup Icon](https://github.com/user-attachments/assets/8089b2a7-978f-4a86-92e6-687f8c6bfcea)](https://www.youtube.com/watch?v=rcGLbFShCfM)
+
 
 ## Agenda
 
 - Welcome / Intro
 - Announcements
-  - Releases
-    - (None)
+  - Upcoming Releases
+    - CommunityTooklit.Maui v12.1.0
+    - CommunityToolkit.Maui.Camera v3.0.0
 - CommunityToolkit.Maui
   - Proposals
     - Vlad - [Camera recording](https://github.com/CommunityToolkit/Maui/issues/2706)
