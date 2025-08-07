@@ -17,6 +17,9 @@
   - Proposals
   - Issues
   - PRs 
+       - Vlad - Camera video recording - https://github.com/CommunityToolkit/Maui/pull/2710
+       - James - Add missing media3 Stub OnPositionDiscontinuity back to Android - https://github.com/CommunityToolkit/Maui/pull/2825
+       - James - Full screen events - https://github.com/CommunityToolkit/Maui/pull/2041
 
 - CommunityToolkit.Maui.Markup
   - Proposals
