@@ -8,7 +8,7 @@
 
 - Welcome / Intro
 - Announcements
-  - (None)
+  - (Vlad) .NET Foundation Candidate
 - CommunityToolkit.Maui
   - Proposals
     - (None)
