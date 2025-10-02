@@ -9,6 +9,7 @@ https://www.youtube.com/watch?v=RPEmLzBJ4fs
 - Welcome / Intro
 - Announcements
   - (Vlad) .NET Foundation Candidate
+  - (Brandon) .NET 10 Updates
 - CommunityToolkit.Maui
   - Proposals
     - (None)
