@@ -1,6 +1,8 @@
 ## Monthly Live Stream
 
-https://www.youtube.com/watch?v=RPEmLzBJ4fs
+
+[![](https://github.com/user-attachments/assets/76cf7d38-7f1b-412b-85f5-64cb10754f90)](https://www.youtube.com/watch?v=RPEmLzBJ4fs)
+
 
 
 
