@@ -15,9 +15,10 @@
   - Proposals
     - (None)
   - Issues
-    - 
+    - (Vlad) https://github.com/CommunityToolkit/Maui/issues/2930
   - PRs 
-    - 
+    - (Brandon) https://github.com/CommunityToolkit/Maui/pull/2902
+    - (Vlad) https://github.com/CommunityToolkit/Maui/pull/2722
 
 - CommunityToolkit.Maui.Markup
   - Proposals
