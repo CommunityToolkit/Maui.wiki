@@ -23,7 +23,8 @@
   - PRs 
     - (Brandon) .NET 10 Support https://github.com/CommunityToolkit/Maui/pull/2902
     - (Vlad) Parse double precision using InvariantCulture https://github.com/CommunityToolkit/Maui/pull/2722
-
+  - Discussions
+    - (Cliff) BindableProperty Source Generator https://github.com/CommunityToolkit/Maui/discussions/2687
 - CommunityToolkit.Maui.Markup
   - Proposals
     - (None)
