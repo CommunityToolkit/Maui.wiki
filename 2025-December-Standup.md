@@ -14,7 +14,7 @@
   - Issues
     - (None)
   - PRs 
-    - (James) Android Service Update https://github.com/CommunityToolkit/Maui/pulls?q=is%3Aopen+is%3Apr+label%3A%22needs+discussion%22
+    - (James) Android Service Update https://github.com/CommunityToolkit/Maui/pull/2897
     - (Brandon) Using PointerGesture to avoid blocking Popup taps https://github.com/CommunityToolkit/Maui/pull/2871
   - Discussions
 - CommunityToolkit.Maui.Markup
