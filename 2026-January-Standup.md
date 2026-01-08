@@ -24,9 +24,9 @@
 
 - CommunityToolkit.Maui.Markup
   - Proposals
-    - (Brandon) Automated Setter method for Two-Way Binding and Default BindableProperties https://github.com/CommunityToolkit/Maui.Markup/issues/345
+    - (None)
   - PRs
-    - (Brandon) Update to .NET 9 https://github.com/CommunityToolkit/Maui.Markup/pull/324
+    - (None)
   - Issues
     - (None)
   - Discussions
