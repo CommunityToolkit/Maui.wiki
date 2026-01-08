@@ -8,12 +8,12 @@
 - Welcome / Intro
 - CommunityToolkit.Maui
   - Announcements
-    - (Brandon) [AttachedBindableProperty] https://github.com/CommunityToolkit/Maui/pull/3024
   - Proposals
     - (None)
   - Issues
     - (None)
   - PRs
+    - (Brandon) [AttachedBindableProperty] https://github.com/CommunityToolkit/Maui/pull/3024
     - (Brandon) BindableProperty non-static methods https://github.com/CommunityToolkit/Maui/pull/3002
     - (Brandon / James) Android Service Update https://github.com/CommunityToolkit/Maui/pull/2897
     - (James) Fix clicking on notification does not restore activity https://github.com/CommunityToolkit/Maui/pull/2979
