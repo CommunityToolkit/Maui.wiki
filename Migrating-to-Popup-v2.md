@@ -12,6 +12,10 @@ The original implementation made use of platform specific implementations to sho
 
 If you are in the process of migrating from v1 to v2 or are about to begin that journey the following article is aimed at helping.
 
+### New Popup lifecycle 
+
+Popups are now displayed as modal pages. The result of this means that any calling page will receive the typical page lifecycle events such as OnDisappearing, OnNavigatingFrom, etc.
+
 ### The `IPopupService` interface has moved namespaces
 
 We have moved `IPopupService` from `CommunityToolkit.Maui.Core` to `CommunityToolkit.Maui`. You will likely need to update any `using` statements in the files where you use `IPopupService` from `using CommunityToolkit.Maui.Core;` to `using CommunityToolkit.Maui;`.
