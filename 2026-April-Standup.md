@@ -13,7 +13,7 @@
   - Issues
     - (Vlad) Anchor replacement/documentation missing in PopupV2  https://github.com/CommunityToolkit/Maui/issues/2898
   - PRs
-    - (None)
+    - (Vlad) SpeechToText AutostopSilenceTimeout https://github.com/CommunityToolkit/Maui/pull/3111
   - Discussions
     - (None)
 
