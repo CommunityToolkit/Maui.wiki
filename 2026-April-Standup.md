@@ -12,7 +12,7 @@
       - CommunityToolkit.Maui.MediaElement v8.0.2
       - CommunityToolkit.Maui.Camera v6.0.1
   - Proposals
-    - (None)
+    - (James) Streaming media source https://github.com/CommunityToolkit/Maui/discussions/2968
   - Issues
     - (Vlad) Anchor replacement/documentation missing in PopupV2  https://github.com/CommunityToolkit/Maui/issues/2898
   - PRs
