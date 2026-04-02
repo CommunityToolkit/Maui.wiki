@@ -7,15 +7,15 @@
 - Welcome / Intro
 - CommunityToolkit.Maui
   - Announcements
-    - 
+    - (None)
   - Proposals
-    - 
+    - (None)
   - Issues
-    - 
+    - (Vlad) Anchor replacement/documentation missing in PopupV2  https://github.com/CommunityToolkit/Maui/issues/2898
   - PRs
-    - 
+    - (None)
   - Discussions
-    - 
+    - (None)
 
 - CommunityToolkit.Maui.Markup
   - Proposals
