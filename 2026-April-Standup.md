@@ -7,7 +7,10 @@
 - Welcome / Intro
 - CommunityToolkit.Maui
   - Announcements
-    - (None)
+    - (Brandon) New Releases
+      - CommunityToolkit.Maui v14.1.0
+      - CommunityToolkit.Maui.MediaElement v8.0.2
+      - CommunityToolkit.Maui.Camera v6.0.1
   - Proposals
     - (None)
   - Issues
