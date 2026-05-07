@@ -14,7 +14,8 @@
   - Issues
     - (None) 
   - PRs
-    - (None) 
+    - (Brandon) CameraView Torch Support https://github.com/CommunityToolkit/Maui/pull/3211
+    - (Vlad) Allow camera usage when microphone permission is denied on Windows  https://github.com/CommunityToolkit/Maui/pull/3140
   - Discussions
     - (None)
 
