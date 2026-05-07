@@ -1,6 +1,6 @@
 ## Monthly Live Stream
 
-[![](https://github.com/user-attachments/assets/cb945423-c5d6-4276-9880-838ffec9b296)](https://www.youtube.com/watch?v=gF1YSJyxAB8)
+[![](https://github.com/user-attachments/assets/64be9f15-2ac6-456d-8e28-742d083846a2)](https://www.youtube.com/watch?v=ZuoppreJeto)
 
 ## Agenda
 
@@ -26,6 +26,6 @@
   - Issues
     - (None)
   - Discussions
-    - (Brandon) BindingBase Extension https://github.com/CommunityToolkit/Maui.Markup/discussions/416
+    - (None)
 - Community Q+A
   - We'll also read + answer questions in the comments during the live stream when not speaking / presenting!
