@@ -7,6 +7,7 @@
 - Welcome / Intro
 - CommunityToolkit.Maui
   - Announcements
+    - .NET 11 PR coming soon!
   - Proposals
     - (Brandon) Add Step / divisibility validation to NumericValidationBehavior https://github.com/CommunityToolkit/Maui/issues/3324
   - Issues
