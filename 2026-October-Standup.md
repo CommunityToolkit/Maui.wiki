@@ -1,6 +1,6 @@
 ## Monthly Live Stream
 
-<!-- TODO: Add YouTube live stream thumbnail + link -->
+![](https://github.com/user-attachments/assets/26bf5cc5-bfd1-4946-bb26-e3395f65c229)[https://www.youtube.com/watch?v=QuW6OokYbdA]
 
 ## Agenda
 
