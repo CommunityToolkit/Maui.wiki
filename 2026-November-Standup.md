@@ -1,6 +1,6 @@
 ## Monthly Live Stream
 
-[![](https://github.com/user-attachments/assets/26bf5cc5-bfd1-4946-bb26-e3395f65c229)](https://www.youtube.com/watch?v=QuW6OokYbdA)
+[![](https://github.com/user-attachments/assets/d4647fe4-726d-4677-821b-d658979f76a9)](https://www.youtube.com/watch?v=Aa6SJnnUCrY)
 
 ## Agenda
 
