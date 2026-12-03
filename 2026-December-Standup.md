@@ -16,6 +16,7 @@
         - (Brandon) Let libraries describe the bindable properties their source generators emit: https://github.com/dotnet/maui/pull/40760
     - (Brandon) Add `TryShowPopupAsync` and `TryClosePopupAsync`: https://github.com/CommunityToolkit/Maui/pull/3244
     - (Brandon) Add 11 Animations for AnimationBehavior: https://github.com/CommunityToolkit/Maui/pull/1232
+    - (Vlad) Speech To Text from file: https://github.com/CommunityToolkit/Maui/pull/3304
     - (Brandon) Add `ColorPicker`: https://github.com/CommunityToolkit/Maui/pull/3467
     - (Brandon) Add `SegmentedControl`: https://github.com/CommunityToolkit/Maui/pull/3466
     - (Brandon) Add Anchored Popover: https://github.com/CommunityToolkit/Maui/pull/3465 
