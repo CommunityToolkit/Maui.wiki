@@ -65,6 +65,20 @@ You can now use any `View` as the popup content without needing to inherit from 
 </toolkit:Popup>
 ```
 
+#### `Anchor` has been removed
+
+`Popup` v2 has no `Anchor` property, so a `Popup` no longer opens next to another view.
+
+Its replacement is a new view, `Popover`, which opens next to the view you choose. It isn't released yet: follow [#3465](https://github.com/CommunityToolkit/Maui/pull/3465) for its progress.
+
+```diff
+- popup.Anchor = MyButton;
+- await this.ShowPopupAsync(popup);
++ await popover.ShowAsync(MyButton);
+```
+
+Until `Popover` ships, you can place a `Popup` on the page with its `HorizontalOptions`, `VerticalOptions` and `Margin` properties.
+
 #### `CanBeDismissedByTappingOutsideOfPopup` has been moved
 
 This can now be controller by the [`PopupOptions`](#popupoptions) class.
